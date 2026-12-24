@@ -1,0 +1,13 @@
+int Calculate() {
+    int a, b, c, result, Aa, BB;
+    float scaled, shifted;
+    a = 10;
+    b = 3;
+    c = 2;
+    Aa = a - b - c;
+    BB = (a - b) - c;
+    scaled = itof(Aa + BB);
+    shifted = scaled - (2.5 + 0.5);
+    result = ftoi(shifted) + c;
+    return result;
+}
